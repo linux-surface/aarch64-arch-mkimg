@@ -39,6 +39,6 @@ EOF
     # not yet figured out why, so as a workaround install the problematic
     # packages here. If the download/installation fails, wait for a bit and try
     # again, up to 5 times before giving up.
-    __pacman_install_retry linux-firmware-msft-surface-pro-x linux-firmware-msft-surface-pro-x-qcom
+    __pacman_install_retry linux-firmware-msft-surface-pro-x
     __pacman_install_retry linux-surface linux-surface-headers
 }
